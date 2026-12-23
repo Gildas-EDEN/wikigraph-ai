@@ -1,0 +1,7 @@
+{
+  "cache_version": 1,
+  "cached_at": "2026-12-22T16:03:42.910796+00:00",
+  "title": "Antecedent (logic)",
+  "url": "https://en.wikipedia.org/wiki/Antecedent_(logic)",
+  "text": "An antecedent is the first half of a hypothetical proposition, whenever the if-clause precedes the then-clause. In some contexts the antecedent is called the protasis.\n\nExamples:\n\nIf P, then Q.\n\nThis is a nonlogical formulation of a hypothetical proposition. In this case, the antecedent is P, and the consequent is Q. In the implication \" ϕ implies ψ \", ϕ is called the antecedent and ψ is called the consequent. Antecedent and consequent are connected via logical connective to form a proposition.\n\nIf X is a man, then X is mortal.\n\n\" X is a man\" is the antecedent for this proposition while \" X is mortal\" is the consequent of the proposition.\n\nIf men have walked on the Moon, then I am the king of France.\n\nHere, \"men have walked on the Moon\" is the antecedent and \"I am the king of France\" is the consequent.\n\nLet y = x + 1.\n\nIf x = 1 then y = 2.\n\n\" x = 1 \" is the antecedent and \" y = 2 \" is the consequent of this hypothetical proposition."
+}
